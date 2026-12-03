@@ -22,7 +22,7 @@
 
 ## Projects
 
-### 📝 Gloss
+### 🧩 Gloss
 
 A local-first command glossary for your terminal.
 
@@ -31,7 +31,7 @@ Gloss keeps useful shell commands organized and easy to find. Save them with des
 - GitHub: https://github.com/Architeg/gloss
 - Website: https://worksfine.dev/gloss/
 
-### ⭐ Miyoo Better Favorites
+### 🧩 Miyoo Better Favorites
 
 An alternative Favorites app for Miyoo Mini and Mini Plus running Onion OS.
 
